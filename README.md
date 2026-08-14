@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Hoggie</h1>
-<h3 align="center">A new coder and working on my own homeserver!</h3>
+<h1 align="center">Hi 👋, I'm Bigchicken</h1>
+<h3 align="center">A new coder and working on my own minecraft practicr map and some coding projects!</h3>
 
 - 🔭 I’m currently working on **My homeserver**
 
@@ -7,9 +7,9 @@
 
 - 🤝 I’m looking for help with **My Grafana setup?**
 
-- 💬 Ask me about **My homeserver**
+- 💬 Ask me about **My Practice Map**
 
-- ⚡ Fun fact **I like my homeserver**
+- ⚡ Fun fact **I like Programming**
 
 
 <h3 align="left">Languages and Tools:</h3>
