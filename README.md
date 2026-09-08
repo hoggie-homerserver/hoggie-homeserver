@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Bigchicken</h1>
-<h3 align="center">A new coder and working on my own minecraft practicr map and some coding projects!</h3>
+<h3 align="center">A new coder and working on my own minecraft practice map and some coding projects!</h3>
 
 - 🔭 I’m currently working on **My homeserver**
 
 - 🌱 I’m currently learning **Python and javascript.**
 
-- 🤝 I’m looking for help with **My Grafana setup?**
+- 🤝 I’m looking for help with **The coding of a custom minrcraft pvp bot using Herobot**
 
 - 💬 Ask me about **My Practice Map**
 
