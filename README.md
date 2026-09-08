@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Python and javascript.**
 
-- 🤝 I’m looking for help with **The coding of a custom minrcraft pvp bot using Herobot**
+- 🤝 I’m looking for help with **The coding of a custom minecraft pvp bot using Herobot**
 
 - 💬 Ask me about **My Practice Map**
 
